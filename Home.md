@@ -45,6 +45,7 @@ public class APIMethodExample : MonoBehaviour
 }
 ```
 
+
 ## Damage AI
 * AI Take Damage Method, can be called from anywhere.
 ```CSharp
@@ -61,4 +62,67 @@ public class APIMethodExample : MonoBehaviour
 ***
 
 # Command Manager API
-* **Command Manager** component is the main API handler of the **Universal AI 2.0**
+* **Command Manager** component is the main API handler of the **Universal AI 2.0**.
+
+# General
+
+### AddIgnoredTarget
+* Adds the given GameObject as ignored list for the AI. AI won't detect and will ignore this GameObject.
+```CSharp
+ void AddIgnoredTarget(GameObject Target)
+```
+***
+### RemoveIgnoredTarget
+* Removes the given GameObject from the ignored list of the AI. AI will no longer ignore this GameObject.
+```CSharp
+ void RemoveIgnoredTarget(GameObject Target)
+```
+***
+### ClearAllIgnoredTargets
+* Removes every GameObject from the ignored list of the AI. AI will no longer ignore these GameObjects.
+```CSharp
+ void ClearAllIgnoredTargets()
+```
+***
+### GetTarget
+* Returns The Current Target GameObject Of The AI. Will Return Null If There Is Currently No Target.
+```CSharp
+ GameObject GetTarget()
+```
+***
+### SetTarget
+* Sets the AI's new target.
+```CSharp
+ void SetTarget(GameObject newTarget)
+```
+***
+### SetDestination
+* Sets the new destination for the AI, (if the AI isn't wandering, AI will go to the given destination whenever it wanders again).
+```CSharp
+ void SetDestination(Vector3 newDestination)
+```
+***
+### ChangeDetectionType
+* Changes the AI's current detection type.
+```CSharp
+ void ChangeDetectionType(UniversalAIEnums.DetectionType detectionType)
+```
+***
+### ChangeFaction
+* Changes the AI's current faction group.
+```CSharp
+ void ChangeFaction(UniversalAIEnums.Factions factions)
+```
+***
+### GetDetectionType
+* Returns the AI's current detection type.
+```CSharp
+ UniversalAIEnums.DetectionType GetDetectionType()
+```
+***
+### GetFaction
+* Returns the AI's current faction.
+```CSharp
+ UniversalAIEnums.Factions GetFaction()
+```
+***
