@@ -2,5 +2,5 @@
 
 ***
 
-###*  **Getting Started**
-###*  **Damage Method**
+###  **Getting Started**
+###  **Damage Method**
