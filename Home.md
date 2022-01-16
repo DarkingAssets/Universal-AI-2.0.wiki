@@ -223,3 +223,27 @@ public class APIMethodExample : MonoBehaviour
  void DisableHealthRegeneration()
 ```
 ***
+# Companion API
+* To call these methods, you need to say: **CommandManager.CompanionCommands** instead of only **CommandManager**.
+
+### ChangeAttackState
+* Changes the companion AI's attack state (Aggressive, Passive)
+```CSharp
+ void ChangeAttackState(AttackState newAttackState)
+```
+***
+### ChangeCompanionBehaviour
+* Changes the companion AI's behaviour (Follow, Stay)
+```CSharp
+ void ChangeCompanionBehaviour(CompanionBehaviour newBehaviour)
+```
+***
+# Pet API
+* To call these methods, you need to say: **CommandManager.PetCommands** instead of only **CommandManager**.
+
+### ChangePetBehaviour
+* Changes the pet AI's behaviour (Follow, Stay)
+```CSharp
+ void ChangePetBehaviour(PetBehaviour newBehaviour)
+```
+***
