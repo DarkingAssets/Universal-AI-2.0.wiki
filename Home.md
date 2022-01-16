@@ -97,7 +97,7 @@ public class APIMethodExample : MonoBehaviour
 ```
 ***
 ### SetDestination
-* Sets the new destination for the AI, (if the AI isn't wandering, AI will go to the given destination whenever it wanders again).
+* Sets the new destination for the AI, (if the AI isn't wandering, AI will go to the given destination whenever it wanders).
 ```CSharp
  void SetDestination(Vector3 newDestination)
 ```
@@ -124,5 +124,47 @@ public class APIMethodExample : MonoBehaviour
 * Returns the AI's current faction.
 ```CSharp
  UniversalAIEnums.Factions GetFaction()
+```
+***
+### KillAI
+* Kills the AI with a delay or instantly.
+```CSharp
+ void KillAI(float delay = 0f)
+```
+***
+### FreezeAI
+* Freezes the AI with a delay or instantly.
+```CSharp
+ void FreezeAI(float delay = 0f)
+```
+***
+### UnFreezeAI
+* UnFreezes the AI with a delay or instantly.
+```CSharp
+ void UnFreezeAI(float delay = 0f)
+```
+***
+### ReviveAI
+* Revives the AI (can't revive ragdoll death AI).
+```CSharp
+ void ReviveAI()
+```
+***
+### SetAIHealth
+* Sets the AI health.
+```CSharp
+ void SetAIHealth(float newHealth)
+```
+***
+### RefillAIHealth
+* Refills the AI health.
+```CSharp
+ void RefillAIHealth()
+```
+***
+### GetHealth
+* Returns the AI health.
+```CSharp
+ float GetHealth()
 ```
 ***
