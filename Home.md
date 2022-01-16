@@ -15,7 +15,8 @@
 ```CSharp
  CommandManager = YourAIObject.GetComponent<UniversalAICommandManager>();
 ```
-* Here is a full working example for getting the needed components and calling an API method for example:
+* Here is a full working example for getting the needed components and calling an API method for example: (You need to attach this to your AI GameObject to make it work).
+
 ```CSharp
 using UnityEngine;
 
@@ -24,14 +25,13 @@ using UniversalAI;
 
 public class APIMethodExample : MonoBehaviour
 {
-    public GameObject MyAIObject = null; 
     UniversalAISystem AISystem;
     UniversalAICommandManager CommandManager;
 
-    //On Start, we get the needed components from our 'MyAIObject' object.
+    //On Start, we get the needed components from our AI.
     void Start()
     {
-        AISystem = MyAIObject.GetComponent<UniversalAISystem>();
+        AISystem = GetComponent<UniversalAISystem>();
         CommandManager = AISystem.UniversalAICommandManager;
     }
     
