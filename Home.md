@@ -17,10 +17,11 @@
 ```
 * Here is a full working example for getting the needed components and calling an API method for example:
 ```CSharp
- using UnityEngine;
+using UnityEngine;
 
 //Import UniversalAI namespace.
 using UniversalAI;
+
 public class APIMethodExample : MonoBehaviour
 {
     public GameObject MyAIObject = null; 
@@ -166,5 +167,59 @@ public class APIMethodExample : MonoBehaviour
 * Returns the AI health.
 ```CSharp
  float GetHealth()
+```
+***
+### ChangeAIType
+* Sets the AI type.
+```CSharp
+ void ChangeAIType(UniversalAIEnums.AIType AIType)
+```
+***
+### ChangeAIConfidence
+* Sets the AI confidence.
+```CSharp
+ void ChangeAIConfidence(UniversalAIEnums.AIConfidence AIConfidence)
+```
+***
+### ChangeAIWanderType
+* Sets the AI wander type.
+```CSharp
+ void ChangeAIWanderType(UniversalAIEnums.WanderType wanderType)
+```
+***
+### GetAIType
+* Returns the current AI type.
+```CSharp
+ UniversalAIEnums.AIType GetAIType()
+```
+***
+### GetAIConfidence
+* Returns the current AI confidence.
+```CSharp
+ UniversalAIEnums.AIConfidence GetAIConfidence()
+```
+***
+### GetAIWanderType
+* Returns the current AI wander type.
+```CSharp
+ UniversalAIEnums.WanderType GetAIWanderType()
+```
+***
+### GetTargetDistance
+* Returns the current distance between AI and AI's current target, (Returns -1 if the target is null).
+```CSharp
+ float GetTargetDistance()
+```
+***
+### EnableHealthRegeneration
+* Enables the health regeneration for the AI
+```CSharp
+ void EnableHealthRegeneration()
+```
+***
+### DisableHealthRegeneration
+* Disables the health regeneration for the AI
+```CSharp
+ void DisableHealthRegeneration()
 ```
 ***
