@@ -103,6 +103,18 @@ public class APIMethodExample : MonoBehaviour
  void SetDestination(Vector3 newDestination)
 ```
 ***
+### StopAIBehaviour
+* Stops The AI Behaviour, So The User Can Add Their Custom Actions / Code / Behaviour etc.
+```CSharp
+ void StopAIBehaviour()
+```
+***
+### StartAIBehaviour
+* Starts The AI Behaviour Again.
+```CSharp
+ void StartAIBehaviour()
+```
+***
 ### ChangeDetectionType
 * Changes the AI's current detection type.
 ```CSharp
